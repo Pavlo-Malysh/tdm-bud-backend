@@ -2,8 +2,6 @@ import { Hono } from 'hono';
 import {
     getProjectsController,
     getProjectByIdController,
-    createProjectController,
-    patchProjectController,
 } from '../controllers/projects.js';
 
 const router = new Hono();
