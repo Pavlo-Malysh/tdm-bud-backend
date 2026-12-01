@@ -19,4 +19,14 @@ export const createLeadSchema = Joi.object({
             'any.required': "Телефон обов'язковий",
         }),
 
+    // Рекламна атрибуція з сайту (необов'язкові поля)
+    gclid: Joi.string().trim().max(300),
+    gbraid: Joi.string().trim().max(300),
+    wbraid: Joi.string().trim().max(300),
+    utm_source: Joi.string().trim().max(300),
+    utm_medium: Joi.string().trim().max(300),
+    utm_campaign: Joi.string().trim().max(300),
+    utm_term: Joi.string().trim().max(300),
+    utm_content: Joi.string().trim().max(300),
+    landing_page: Joi.string().trim().max(300),
 });

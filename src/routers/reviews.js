@@ -1,5 +1,5 @@
 import { Hono } from 'hono';
-import { getReviewsController, createReviewController } from '../controllers/reviews.js';
+import { getReviewsController } from '../controllers/reviews.js';
 
 const router = new Hono();
 
